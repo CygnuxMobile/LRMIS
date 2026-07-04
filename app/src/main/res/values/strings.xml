@@ -1,0 +1,353 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">LRMIS</string>
+
+    <string name="loading">Loading…</string>
+    <string name="no_internet_connection">No internet connection!</string>
+    <string name="lbl_user_id">User Id</string>
+    <string name="lbl_login">Login</string>
+    <string name="msg_2023_build_1">2023 | Build .1.0.0.0</string>
+    <string name="lbl_sign_up">Sign up</string>
+    <string name="lbl_password">Password</string>
+    <string name="lbl_remember_me">Remember me</string>
+    <string name="msg_please_enter_valid_pa">Please enter valid password</string>
+    <string name="lbl_log_out">Log Out</string>
+    <string name="lbl_reset">Reset</string>
+    <string name="lbl_cancel">Cancel</string>
+    <string name="msg_conform_new_pas">Conform New Password</string>
+    <string name="lbl_old_password">Old Password</string>
+    <string name="lbl_submit">Submit</string>
+    <string name="lbl_new_password">New Password</string>
+    <string name="msg_do_you_want_to">Do you want to log out?</string>
+    <string name="msg_do_you_exit">Do you want to exit?</string>
+    <string name="if_you_exit">Are you sure You want to exit ?</string>
+    <string name="msg_exit">Exit</string>
+    <string name="lbl_change_password">Change Password</string>
+    <string name="lbl_v_1_0_1">V 1.0.1</string>
+    <string name="lbl_c003">C003</string>
+    <string name="lbl_user_a">User A</string>
+    <string name="lbl_home">Home</string>
+
+
+    <string name="lbl_logout">Logout</string>
+
+    <string name="msg_livestock_updat">Livestock Updates </string>
+    <string name="msg_LiveStock_Transaction">Livestock Transaction </string>
+    <string name="msg_change_of_ownership_transaction">Livestock Change of Ownership </string>
+    <string name="msg_Marking_Transaction">Marking Transaction </string>
+    <string name="msg_get_all_the_lat">Get all the latest updates here..</string>
+    <string name="msg_get_all_animal">Get all livestock transaction here..</string>
+    <string name="msg_get_all_the_mar">Get all the marking here..</string>
+
+
+    <string name="lbl_chief02">CHIEF02</string>
+    <string name="lbl_chief01">CHIEF01</string>
+    <string name="msg_enter_detail_to3">Enter detail to add new owner</string>
+    <string name="msg_enter_detail_to2">Enter detail to find new owner</string>
+    <string name="lbl_add_owner">Add Owner</string>
+    <string name="lbl_age">Age</string>
+    <string name="lbl_reason">Reason..</string>
+    <string name="lbl_description">Description</string>
+    <string name="reason_for_unmarked">Reason For Unmarked</string>
+    <string name="lbl_1234">1234</string>
+    <string name="lbl_new_owners">New Owners</string>
+    <string name="msg_enter_detail_to">Enter detail to get owner</string>
+    <string name="msg_enter_details_f">Enter Details for transfer</string>
+    <string name="lbl_lrmisab126">LRMISAB126</string>
+    <string name="lbl_ward_b2">Ward b</string>
+    <string name="lbl_abc">Abc...</string>
+    <string name="lbl_lrmisab125">LRMISAB125</string>
+    <string name="lbl_find_owner">Find Owner</string>
+    <string name="lbl_transfer_to">Transfer To</string>
+    <string name="lbl_male">Male</string>
+    <string name="male_marked_count">Male Marked Count</string>
+    <string name="female_marked_count">Female Marked Count</string>
+    <string name="init_count">init Count</string>
+    <string name="msg_chief_lrmis_no">Chief LRMIS No.</string>
+    <string name="msg_lrmis_no_for_o">LRMIS No. for Owner</string>
+    <string name="msg_category_for_li">Category for Livestock Owner</string>
+    <string name="msg_lrmis_no_for_n">LRMIS No. for New Owner</string>
+    <string name="lbl_name">Name</string>
+    <string name="lbl_surname">Surname</string>
+    <string name="lbl_preview">Preview</string>
+    <string name="lbl_ward_d">Ward D</string>
+    <string name="lbl_ward_e">Ward E</string>
+    <string name="lbl_ward_b">Ward B</string>
+    <string name="lbl_find_new_owner">Find New Owner</string>
+    <string name="lbl_ward_c">Ward C</string>
+    <string name="lbl_choose">Choose</string>
+    <string name="lbl_save">Save</string>
+    <string name="verify_and_save">Verify &amp; Save</string>
+    <string name="lbl_save_and_verify_chief">Save &amp; Verify Chief</string>
+    <string name="lbl_close">Close</string>
+    <string name="lbl_babeisi_no">Babeisi No.</string>
+    <string name="lbl_ward_a">Ward A</string>
+    <string name="lbl_area_b">Area b</string>
+    <string name="msg_animal_transact2">Livestock Transaction Preview</string>
+    <string name="lbl_area_a">Area a</string>
+    <string name="lbl_berea">Berea</string>
+    <string name="msg_chief_district">Chief District for Current Owner</string>
+    <string name="lbl_gender">Gender</string>
+    <string name="lbl_sex">Sex</string>
+    <string name="msg_reason_for_issu">Reason for Issuing Babeisi</string>
+    <string name="lbl_5">5</string>
+    <string name="msg_tlakana_tsooana">Tlakana-Tsooana Number</string>
+    <string name="Tlakana_Tsooana_attachment">Tlakana-Tsooana Attachment</string>
+    <string name="select_attachment">Select Attachment</string>
+    <string name="Tlakana_Tsooana">Tlakana-Tsooana</string>
+    <string name="tt_attached">Tlakana-Tsooana Attached</string>
+    <string name="msg_animal_transact">Livestock Transaction</string>
+    <string name="lbl_123">123</string>
+    <string name="lbl_area_for_chief">Area for Chief</string>
+    <string name="lbl_125">125</string>
+    <string name="lbl_ward_for_chief">Ward for Chief</string>
+    <string name="lbl_add_new_owner">Add New Owner</string>
+    <string name="lbl_category_c">Category c</string>
+    <string name="lbl_category_b">Category b</string>
+    <string name="lbl_jhon">Jhon</string>
+    <string name="lbl_color">Color</string>
+    <string name="lbl_white">White</string>
+    <string name="lbl_or">Or</string>
+    <string name="lbl_district">District</string>
+    <string name="lbl_id_number">ID Number</string>
+    <string name="lbl_phone_number">Phone Number</string>
+    <string name="msg_lrmis_no_of_ch">LRMIS No. of Chief</string>
+    <string name="lbl_ab125">AB125</string>
+    <string name="lbl_ab123">AB123</string>
+    <string name="lbl_new_owner_list">New Owner List</string>
+
+
+    <!--worda kadayach-->
+
+    <string name="lbl_60">60</string>
+
+    <string name="msg_stock_booklet_n">Stock Booklet No.</string>
+
+    <string name="lbl_decrease">Decrease</string>
+    <string name="lbl_upload">Upload</string>
+
+
+    <string name="lbl_20_05_2023">20-05-2023</string>
+
+    <string name="lbl_cattle">Cattle</string>
+
+
+    <string name="download_log_file">Download Log File</string>
+    <string name="update_history">Update History</string>
+    <string name="master_stock_register">Master Stock Register</string>
+    <string name="marking_summary">Marking Details</string>
+
+    <string name="lbl_increase">Increase</string>
+    <string name="lbl_50">50</string>
+    <string name="msg_livestock_updat4">Livestock Updates </string>
+    <string name="msg_livestock_updat3">Livestock Update Preview</string>
+    <string name="lbl_horse">Horse</string>
+
+
+    <string name="lbl_mules">Mules</string>
+
+    <string name="lbl_255">255</string>
+
+    <string name="msg_reason_for_incr">Reason for Increase</string>
+
+    <string name="lbl_date">Date</string>
+    <string name="lbl_date_of_birthday">Date of birthday</string>
+    <string name="lbl_owner01">OWNER01</string>
+
+    <string name="lbl_owner02">OWNER02</string>
+
+    <string name="lbl_sheep">Sheep</string>
+
+    <string name="msg_animal_transact3">Livestock Transaction Preview</string>
+
+    <string name="msg_decrease_due_to">Decrease due to...</string>
+    <string name="marking_livestock">Marking Livestock</string>
+
+    <string name="lbl_pigs">Pigs</string>
+
+    <string name="lbl_128">128</string>
+    <string name="lbl_sync">Sync</string>
+    <string name="lbl_Update">Update</string>
+    <string name="lbl_Upload">Upload</string>
+    <string name="lbl_log_file_download">Log File Download</string>
+    <string name="lbl_next">Next</string>
+
+    <string name="lbl_total_decrease">Total Decrease</string>
+
+    <string name="lbl_112">112</string>
+
+    <string name="msg_increase_due_to">Increase due to...</string>
+    <string name="msg_total_number_of">Total number of Livestock</string>
+    <string name="lbl_116">116</string>
+    <string name="lbl_115">115</string>
+    <string name="lbl_buffalo">Buffalo</string>
+
+    <string name="lbl_110">110</string>
+
+    <string name="lbl_109">109</string>
+    <string name="lbl_108">108</string>
+    <string name="lbl_total_increase">Total Increase</string>
+
+    <string name="lbl_donkeys">Donkeys</string>
+    <string name="lbl_2023_09_06">2023-09-06</string>
+    <string name="lbl_101">101</string>
+    <string name="msg_reason_for_decr">Reason for Decrease</string>
+
+    <string name="lbl_female">Female</string>
+
+    <string name="msg_decrease_animal">Decrease</string>
+    <string name="lbl_total">Total</string>
+    <string name="lbl_livestock_species">Livestock species</string>
+    <string name="lbl_species">Species</string>
+    <string name="lbl_species_count">Species Count</string>
+    <string name="lbl_220">220</string>
+    <string name="out_of">Out of</string>
+
+    <string name="lbl_livestock_count">Livestock Count</string>
+    <string name="select_color">Select color</string>
+
+    <string name="msg_increase_animal">Increase</string>
+    <string name="lbl_12">12</string>
+
+    <string name="lbl_10">10</string>
+
+    <string name="lbl_11">11</string>
+    <string name="msg_marked_livestoc">Marked Livestocks</string>
+    <string name="lbl_select_animal">Select Livestock species</string>
+
+    <string name="lbl_15">15</string>
+    <string name="lbl_0">0</string>
+
+
+    <string name="msg_marking_transac">Marking Transaction</string>
+
+    <string name="lbl_horses">Horses</string>
+
+
+    <string name="lbl_goats">Goats</string>
+
+    <string name="lbl_page_no">Master Stock Page No.</string>
+    <string name="lbl_3">3</string>
+
+    <string name="lbl_log_out2">Log Out</string>
+    <string name="lbl_05">05</string>
+
+    <string name="lbl_9">9</string>
+
+    <string name="lbl_goat">Goat</string>
+    <string name="msg_marking_transac4">Marking Transaction </string>
+    <string name="msg_marking_history">Marking Transaction History</string>
+    <string name="marking_history">Marking History</string>
+
+    <string name="lbl_update">Update</string>
+    <string name="msg_marking_transac2">Marking Transaction Preview</string>
+
+    <string name="lbl_pag_no">Page No.:</string>
+
+    <string name="lbl_1125">1125</string>
+    <string name="lbl_final_total">Final Total</string>
+
+    <string name="msg_total_marked_species">Total Marked Species</string>
+    <string name="lbl_species_name">Species name</string>
+    <string name="lbl_cow">Cow</string>
+
+    <string name="lbl_150">150</string>
+    <string name="lbl_Stock_Booklet_No">Stock Booklet No.</string>
+    <string name="booklet_no">Booklet No.</string>
+    <string name="please_wait">Please wait...</string>
+
+    <string name="select_district">Select District</string>
+    <string name="district_list">District List</string>
+    <string name="done">Done</string>
+    <string name="district">District</string>
+
+    <string name="enter_old_password">Enter Old Password</string>
+    <string name="enter_new_password">Enter New Password</string>
+    <string name="enter_conform_password">Enter Conform Password</string>
+    <string name="password_do_not_match">Passwords don’t match.</string>
+
+    <string name="go_to_home">Go to Home</string>
+    <string name="finish_to_update">Finish to Update</string>
+    <string name="update_again">Update Again</string>
+    <string name="sync_data">Sync Data</string>
+    <string name="sync_cattle_list">Sync Livestock</string>
+    <string name="sync_chief_list">Sync Chief</string>
+    <string name="sync_default_date">10oct1900</string>
+    <string name="verify_chief_id_card">Verify Chief ID Card</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_date_of_birthday">Select Date Of Birthday</string>
+    <string name="enter_valid_information">Enter Valid Information</string>
+    <string name="password_change_sucessfully">Your Password has been Change</string>
+    <string name="live_stock_owner">Livestock Owner</string>
+    <string name="ok">Ok</string>
+    <string name="verification_successfully_completed">verification successfully completed</string>
+    <string name="user_exists">User exists</string>
+    <string name="verification_donot_match">verification don’t match.</string>
+    <string name="there_is_no_serial_number">There is no serial number</string>
+    <string name="please_select_ward">Please Select Ward</string>
+    <string name="please_select_area">Please Select Area</string>
+    <string name="please_select_category">Please Select Category</string>
+    <string name="please_select_LRMIS_no">Please Select LRMIS No</string>
+    <string name="select_live_stock">Select Livestock</string>
+    <string name="you_enter_number_invalid">You entered number is invalid</string>
+    <string name="please_enter_increase_reason">Please Enter Increase Reason</string>
+    <string name="please_enter_decrease_reason">Please Enter Decrease Reason</string>
+    <string name="decrease_male_count_invalid">Decrease Male Count Invalid</string>
+    <string name="decrease_female_count_invalid">Decrease Female Count Invalid</string>
+    <string name="select_stock_report">Select Stock Report</string>
+    <string name="stock_report_selected">Stock Report Selected</string>
+    <string name="master_stock_report">Master Stock Report</string>
+
+    <string name="select_ward">Select Ward</string>
+    <string name="select_area">Select Area</string>
+    <string name="select_category">Select Category</string>
+    <string name="data_save_sucessfully">Data saved successfully</string>
+    <string name="tap_to_verify">Tap to verify</string>
+    <string name="enter_chief_lrmis_no">Enter Chief LRMIS No</string>
+    <string name="enter_owner_lrmis_no">Enter Owner LRMIS No</string>
+    <string name="please_enter_only_one_value">Please enter any one value</string>
+    <string name="enter_name">Enter Name</string>
+    <string name="enter_surname">Enter Surname</string>
+    <string name="enter_id_number">Enter ID Number</string>
+    <string name="enter_phone_number">Enter Phone Number</string>
+    <string name="go_to_upload">Go to upload</string>
+    <string name="please_upload_livestock_first">Please Upload Livestock First</string>
+    <string name="no_stock_found">No Stock Found</string>
+    <string name="no_update_done">No Update Done</string>
+    <string name="no_data_found">No Data Found</string>
+    <string name="no_owner_list_found_in_this_area">No owner list found in this area</string>
+    <string name="first_owner">First Owner</string>
+    <string name="new_owner">New Owner</string>
+    <string name="chief_number">Chief Number</string>
+    <string name="chief_name">Chief Name</string>
+    <string name="no_owner_lrmis_no_found_in_lso">No owner LRMIS Number found in Livestock owner</string>
+    <string name="year">Years</string>
+    <string name="month">Months</string>
+    <string name="days">Days</string>
+    <string name="add">Add</string>
+    <string name="add_livestock">Add Livestock</string>
+    <string name="delete_all">Delete All</string>
+    <string name="filter">Filter</string>
+    <string name="livestock_transfer_successfully">Livestock Change of Ownership successful</string>
+    <string name="selected_livestock_count">Selected Livestock count</string>
+    <string name="not_found_livestock">Not found Livestock</string>
+    <string name="not_found_marking_list">Not found Marking List</string>
+    <string name="not_found_lso_list">Not found Livestock Owner List</string>
+    <string name="chief_not_found_in_this_area">Chief not found in this area</string>
+    <string name="all_marked">All Marked</string>
+    <string name="first_go_online_and_sync">First go online and sync</string>
+    <string name="livestock_summary_not_found_warning">Your Livestock was not found. Add your Livestock by visiting the nearest office</string>
+    <string name="not_access_module">As per your role you will not be able to access</string>
+
+    <string name="no_marking_found">No Marking Done</string>
+    <string name="marked_by">Marked By</string>
+    <string name="chief">Chief</string>
+    <string name="livestock_owner">Livestock Owner</string>
+    <string name="livestock_update">Livestock Update</string>
+    <string name="livestock_transaction">Livestock Transaction</string>
+    <string name="livestock_marking">Livestock Marking</string>
+    <string name="history">History</string>
+    <string name="transaction_preview">Transaction Preview</string>
+    <string name="same_chief_different_livestock">Update same chief and Different Livestock owner</string>
+    <string name="same_chief_same_livestock">Update same chief and Same Livestock owner</string>
+
+</resources>

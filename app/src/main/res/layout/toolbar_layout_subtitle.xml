@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_toolbar"
+    style="@style/groupStyleteal_600"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_45sdp"
+    android:orientation="horizontal"
+    android:weightSum="1.5">
+
+
+    <ImageView
+        android:id="@+id/img_back"
+        android:layout_width="@dimen/_30sdp"
+        android:layout_height="@dimen/_30sdp"
+        android:layout_alignParentStart="true"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_gravity="center"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:gravity="center"
+        android:src="@drawable/img_arrowpointingleft" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txt_Title"
+            style="@style/txtOutfitbold17"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/msg_LiveStock_Transaction" />
+
+        <TextView
+            android:id="@+id/txt_sub_title"
+            style="@style/txtOutfitbold20"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/lbl_add_new_owner" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imageTimeMachine"
+        android:layout_width="@dimen/_25sdp"
+        android:layout_height="@dimen/_25sdp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_gravity="center|end"
+        android:layout_marginEnd="@dimen/_15sdp"
+        android:scaleType="fitXY"
+        android:src="@drawable/img_timemachine_white"
+        android:visibility="gone" />
+</RelativeLayout>
+

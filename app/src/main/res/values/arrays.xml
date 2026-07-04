@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+<!--    <string-array name="color_array">-->
+<!--        <item>@color/colorRed</item>-->
+<!--        <item>@color/colorGreen</item>-->
+<!--        <item>@color/colorBlue</item>-->
+<!--        <item>@color/colorYellow</item>-->
+<!--        <item>@color/colorCyan</item>-->
+<!--        <item>@color/colorMagenta</item>-->
+<!--        <item>@color/colorOrange</item>-->
+<!--        <item>@color/colorPurple</item>-->
+<!--        <item>@color/colorPink</item>-->
+<!--        <item>@color/colorBrown</item>-->
+<!--        <item>@color/colorTeal</item>-->
+<!--        <item>@color/colorIndigo</item>-->
+<!--        <item>@color/colorLime</item>-->
+<!--        <item>@color/colorAmber</item>-->
+<!--        <item>@color/colorGrey</item>-->
+<!--    </string-array>-->
+
+    <string-array name="color_array">
+        <item>@color/colorRed</item>
+        <item>@color/colorGreen</item>
+        <item>@color/colorBlue</item>
+        <!-- Add other color items here -->
+    </string-array>
+
+
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <item android:id="@+id/imgPasswordReset"
+        android:title="@string/lbl_change_password"
+        android:icon="@drawable/img_inbound_arrow"/>
+    <item android:id="@+id/img_logout" android:title="@string/lbl_logout"/>
+
+</menu>

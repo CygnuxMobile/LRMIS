@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/linearLoginScreen"
+    style="@style/groupStylewhite_A700"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".activity.LoginActivity">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:layout_height="match_parent">
+
+
+    <RelativeLayout
+        android:id="@+id/frameStack"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start">
+
+        <ImageView
+            android:layout_width="@dimen/_100sdp"
+            android:layout_height="@dimen/_150sdp"
+            android:layout_alignParentTop="true"
+            android:layout_gravity="bottom|start"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:scaleType="fitXY"
+            android:src="@drawable/img_group_eclips_1" />
+
+        <ImageView
+            android:layout_width="@dimen/_80sdp"
+            android:layout_height="@dimen/_80sdp"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_65sdp"
+            android:scaleType="fitXY"
+            android:src="@drawable/img_logo" />
+
+    </RelativeLayout>
+
+    <TextView
+        style="@style/txtInterbold32"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginStart="@dimen/_59sdp"
+        android:layout_marginEnd="@dimen/_59sdp"
+        android:singleLine="true"
+        android:text="@string/lbl_login" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="@dimen/_59sdp"
+        android:layout_marginEnd="@dimen/_59sdp"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/et_user_id"
+            style="@style/etSolidRounded"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_25sdp"
+            android:background="@drawable/rectangle_bg_gray_300_radius_24"
+            android:hint="@string/lbl_user_id"
+            android:inputType="text"
+            android:paddingLeft="@dimen/_20sdp"
+            android:paddingTop="@dimen/_10sdp"
+            android:paddingEnd="@dimen/_5sdp"
+            android:paddingBottom="@dimen/_10sdp"
+            android:text=""
+            android:singleLine="true"
+            android:textColorHint="@color/bluegray_400"
+            tools:ignore="Autofill" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_20sdp">
+
+            <EditText
+                android:id="@+id/et_password"
+                style="@style/etSolidRounded"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/rectangle_bg_gray_300_radius_24"
+                android:hint="@string/lbl_password"
+                android:paddingLeft="@dimen/_20sdp"
+                android:paddingTop="@dimen/_10sdp"
+                android:paddingEnd="@dimen/_5sdp"
+                android:paddingBottom="@dimen/_10sdp"
+                android:inputType="textPassword"
+                android:text=""
+                android:singleLine="true"
+                android:textColorHint="@color/bluegray_400"
+                tools:ignore="Autofill" />
+
+            <ImageView
+                android:id="@+id/iv_show_pass"
+                android:layout_width="@dimen/_20sdp"
+                android:layout_height="@dimen/_20sdp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="@dimen/_12sdp"
+                android:alpha=".5"
+                android:padding="@dimen/_3sdp"
+                android:src="@drawable/ic_pass_visible_off" />
+        </RelativeLayout>
+
+    </LinearLayout>
+
+<!--    <EditText-->
+<!--        android:id="@+id/et_user_id"-->
+<!--        style="@style/etSolidRounded"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="@dimen/_59sdp"-->
+<!--        android:layout_marginTop="@dimen/_40sdp"-->
+<!--        android:layout_marginEnd="@dimen/_59sdp"-->
+<!--        android:background="@drawable/rectangle_bg_gray_300_radius_24"-->
+<!--        android:hint="@string/lbl_user_id"-->
+<!--        android:inputType="text"-->
+<!--        android:paddingLeft="@dimen/_20sdp"-->
+<!--        android:paddingTop="@dimen/_10sdp"-->
+<!--        android:paddingEnd="@dimen/_5sdp"-->
+<!--        android:paddingBottom="@dimen/_10sdp"-->
+<!--        android:singleLine="true"-->
+<!--        android:textColorHint="@color/bluegray_400"-->
+<!--        tools:ignore="Autofill" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/et_password"-->
+<!--        style="@style/etSolidRounded"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_marginStart="@dimen/_59sdp"-->
+<!--        android:layout_marginTop="@dimen/_10sdp"-->
+<!--        android:layout_marginEnd="@dimen/_59sdp"-->
+<!--        android:background="@drawable/rectangle_bg_gray_300_radius_24"-->
+<!--        android:hint="@string/lbl_password"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:paddingLeft="@dimen/_20sdp"-->
+<!--        android:paddingTop="@dimen/_10sdp"-->
+<!--        android:paddingEnd="@dimen/_5sdp"-->
+<!--        android:paddingBottom="@dimen/_10sdp"-->
+<!--        android:singleLine="true"-->
+<!--        android:textColorHint="@color/bluegray_400"-->
+<!--        tools:ignore="Autofill" />-->
+
+    <LinearLayout
+        android:id="@+id/rl_remember"
+        style="@style/groupStylecornerRadius"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_61sdp"
+        android:layout_marginTop="@dimen/_18sdp"
+        android:layout_marginEnd="@dimen/_61sdp"
+        android:gravity="start"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <CheckBox
+            android:id="@+id/cb_remember_pass"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_20sdp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:text="@string/lbl_remember_me" />
+
+        <!--        <TextView-->
+        <!--            android:id="@+id/txtRememberme"-->
+        <!--            style="@style/txtIntermedium15"-->
+        <!--            android:layout_width="0dp"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:layout_marginStart="@dimen/_9sdp"-->
+        <!--            android:layout_weight="0.87"-->
+        <!--            android:singleLine="true"-->
+        <!--            android:text="@string/lbl_remember_me" />-->
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btn_sign_up"
+        style="@style/btnSolidRounded"
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_35sdp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginStart="@dimen/_59sdp"
+        android:layout_marginTop="@dimen/_35sdp"
+        android:layout_marginEnd="@dimen/_59sdp"
+        android:layout_marginBottom="@dimen/_30sdp"
+        android:gravity="center"
+        android:singleLine="true"
+        android:text="@string/lbl_login"
+        android:textAllCaps="false"
+       />
+
+    <TextView
+        android:id="@+id/txt_versionName"
+        style="@style/txtIntermedium15_1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginStart="@dimen/_59sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        android:layout_marginEnd="@dimen/_59sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:singleLine="true"
+        android:text="@string/msg_2023_build_1" />
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

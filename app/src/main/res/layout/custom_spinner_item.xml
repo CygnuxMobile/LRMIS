@@ -1,0 +1,22 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/ll_Stackback"
+    style="@style/groupStylecornerRadius_white"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/_40sdp"
+    android:layout_gravity="start|top"
+    android:layout_margin="@dimen/_5sdp"
+    android:orientation="horizontal">
+
+    <Spinner
+        android:id="@+id/Spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:layout_marginLeft="@dimen/_10sdp"
+        android:layout_marginRight="@dimen/_10sdp"
+        android:dropDownSelector="@drawable/img_dropdown"
+        android:gravity="center|left"
+        android:text="@string/lbl_choose" />
+
+</RelativeLayout>

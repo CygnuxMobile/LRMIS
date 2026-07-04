@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_centerInParent="true"
+    android:background="@color/white"
+    tools:context=".activity.FindOwnerListActivity">
+
+    <include
+        android:id="@+id/IdToolbar"
+        layout="@layout/toolbar_layout_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_alignParentTop="true" />
+
+    <SearchView
+        android:id="@+id/searchView"
+        android:layout_below="@+id/IdToolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:iconifiedByDefault="false"
+        android:queryHint="Search Here" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/new_owner_recycler"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/searchView"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:layout_marginBottom="@dimen/_10sdp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        tools:itemCount="4"
+        tools:listitem="@layout/row_new_owner_list" />
+
+<!--    <androidx.appcompat.widget.AppCompatButton-->
+<!--        android:id="@+id/btn_find_new_owner"-->
+<!--        style="@style/btnSolidRounded"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="@dimen/_35sdp"-->
+<!--        android:paddingHorizontal="@dimen/_25sdp"-->
+<!--        android:layout_marginVertical="@dimen/_20sdp"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_gravity="center"-->
+<!--        android:layout_centerHorizontal="true"-->
+<!--        android:gravity="center"-->
+<!--        android:singleLine="true"-->
+<!--        android:text="@string/lbl_add_new_owner"-->
+<!--        android:textAllCaps="false" />-->
+
+<!--    <ImageButton-->
+<!--        android:id="@+id/btn_find_new_owner"-->
+<!--        android:layout_width="@dimen/_80sdp"-->
+<!--        android:layout_height="@dimen/_80sdp"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:layout_alignParentBottom="true"-->
+<!--        android:layout_gravity="end"-->
+<!--        android:layout_marginStart="@dimen/_40sdp"-->
+<!--        android:layout_marginTop="@dimen/_200sdp"-->
+<!--        android:layout_marginEnd="@dimen/_20sdp"-->
+<!--        android:layout_marginBottom="@dimen/_20sdp"-->
+<!--        android:background="@android:color/transparent"-->
+<!--        android:paddingHorizontal="@dimen/_13sdp"-->
+<!--        android:paddingVertical="@dimen/_13sdp"-->
+<!--        android:scaleType="fitCenter"-->
+<!--        android:src="@drawable/img_flaticon_plus" />-->
+
+</RelativeLayout>

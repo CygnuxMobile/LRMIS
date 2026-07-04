@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "388557329438",
+    "firebase_url": "https://lrmis-7dabd-default-rtdb.firebaseio.com",
+    "project_id": "lrmis-7dabd",
+    "storage_bucket": "lrmis-7dabd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:388557329438:android:7969be2a6577a0d3f9ca0f",
+        "android_client_info": {
+          "package_name": "com.livestockregistration.lrmis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAdxWJfMoxaeOrJZi2VLsnLbyu1xy-Pa3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

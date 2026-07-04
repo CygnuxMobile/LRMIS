@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/_5sdp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/txt_count"
+                style="@style/txtIntermedium15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="@string/lbl_11"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginHorizontal="@dimen/_8sdp"
+                android:layout_toRightOf="@+id/txt_count">
+
+                <LinearLayout
+                    android:id="@+id/ll_year"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_border_8"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <TextView
+                        android:id="@+id/txt_year"
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="0"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:text="@string/year"
+                        android:textColor="@color/black" />
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_month"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_border_8"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <TextView
+                        android:id="@+id/txt_month"
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="0"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:text="@string/month"
+                        android:textColor="@color/black" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/ll_days"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="@dimen/_5sdp"
+                    android:layout_weight="1"
+                    android:background="@drawable/radius_border_8"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:paddingVertical="@dimen/_5sdp">
+
+                    <TextView
+                        android:id="@+id/txt_days"
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:text="0"
+                        android:textColor="@color/black" />
+
+                    <TextView
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:text="@string/days"
+                        android:textColor="@color/black" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/iv_delete"-->
+            <!--                android:layout_width="@dimen/_28sdp"-->
+            <!--                android:layout_height="@dimen/_28sdp"-->
+            <!--                android:layout_alignParentRight="true"-->
+            <!--                android:src="@drawable/btn_delete" />-->
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginVertical="@dimen/_8sdp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_weight="1.5">
+
+                <TextView
+                    style="@style/txtInterlight11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/lbl_gender" />
+
+                <TextView
+                    style="@style/txtInterlight11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text=" : " />
+
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                  <!--  <CheckBox
+                        android:id="@+id/checkBoxMale"
+                        style="@style/txtIntersemibold11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_18sdp"
+                        android:buttonTint="@color/teal_600"
+                        android:checked="false"
+                        android:text="M" />
+
+                    <CheckBox
+                        android:id="@+id/checkBoxFemale"
+                        style="@style/txtIntersemibold11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/_18sdp"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:buttonTint="@color/teal_600"
+                        android:checked="false"
+                        android:text="F" />-->
+
+                    <TextView
+                        android:id="@+id/txt_gender"
+                        style="@style/txtIntermedium11"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:layout_marginLeft="@dimen/_3sdp"
+                        android:layout_gravity="center_vertical" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+
+                <TextView
+                    style="@style/txtInterlight11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:layout_gravity="center_vertical"
+                    android:text="@string/lbl_color" />
+
+                <!--<RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_marginLeft="@dimen/_8sdp"
+                    android:background="@drawable/radius_border_8"
+                    android:orientation="horizontal">
+
+                    <Spinner
+                        android:id="@+id/color_spinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:layout_centerVertical="true"
+                        android:layout_marginLeft="@dimen/_10sdp"
+                        android:dropDownSelector="@drawable/img_dropdown"
+                        android:gravity="center|left"
+                        android:text="@string/lbl_choose"
+                        android:textSize="@dimen/_12sdp" />
+
+                </RelativeLayout>-->
+
+                <AutoCompleteTextView
+                    android:id="@+id/color_auto_complete"
+                    android:layout_width="match_parent"
+                    style="@style/groupStylecornerRadius_white"
+                    android:layout_height="@dimen/_35sdp"
+                    android:hint="@string/lbl_color"
+                    android:layout_marginHorizontal="@dimen/_8sdp"
+                    android:paddingLeft="@dimen/_10sdp"
+                    android:layout_gravity="start|top"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gray_200"
+                    android:textSize="@dimen/_13sdp"
+                    android:completionThreshold="1"/>
+<!--                <EditText-->
+<!--                    android:id="@+id/et_color"-->
+<!--                    style="@style/groupStylecornerRadius_white"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="@dimen/_35sdp"-->
+<!--                    android:layout_marginHorizontal="@dimen/_8sdp"-->
+<!--                    android:clickable="true"-->
+<!--                    android:focusable="true"-->
+<!--                    android:focusableInTouchMode="true"-->
+<!--                    android:hint="@string/lbl_color"-->
+<!--                    android:paddingLeft="@dimen/_10sdp"-->
+<!--                    android:textColor="@color/black"-->
+<!--                    android:textColorHint="@color/gray_200"-->
+<!--                    android:textSize="@dimen/_13sdp" />-->
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    style="@style/txtInterlight11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="@string/lbl_babeisi_no" />
+
+                <TextView
+                    style="@style/txtInterlight11"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:text="  :  " />
+
+                <EditText
+                    android:id="@+id/txt_babeisi_no"
+                    style="@style/groupStylecornerRadius_white"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/_30sdp"
+                    android:layout_gravity="start|top"
+                    android:layout_marginTop="@dimen/_2sdp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:hint="@string/lbl_0"
+                    android:minWidth="@dimen/_100sdp"
+                    android:paddingLeft="@dimen/_10sdp"
+                    android:textColor="@color/black"
+                    android:textColorHint="@color/gray_200"
+                    android:textSize="@dimen/_13sdp" />
+
+                <!--            <EditText-->
+                <!--                android:id="@+id/txt_babeisi_no"-->
+                <!--                style="@style/groupStylecornerRadius_white"-->
+                <!--                android:layout_width="match_parent"-->
+                <!--                android:layout_height="@dimen/_33sdp"-->
+                <!--                android:layout_gravity="start|top"-->
+                <!--                android:layout_marginTop="@dimen/_2sdp"-->
+                <!--                android:fontFamily="@font/inter"-->
+                <!--                android:hint="@string/lbl_0"-->
+                <!--                android:inputType="number"-->
+                <!--                android:minWidth="@dimen/_100sdp"-->
+                <!--                android:paddingLeft="@dimen/_10sdp"-->
+                <!--                android:textColor="@color/black"-->
+                <!--                android:textColorHint="@color/gray_200"-->
+                <!--                android:textSize="@dimen/_13sdp" />-->
+
+            </LinearLayout>
+
+            <CheckBox
+                android:id="@+id/transferSelect"
+                style="@style/txtIntersemibold11"
+                android:layout_width="@dimen/_25sdp"
+                android:layout_height="@dimen/_25sdp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:buttonTint="@color/teal_600"
+                android:checked="false" />
+
+        </RelativeLayout>
+
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:background="@color/teal_200" />
+
+</LinearLayout>

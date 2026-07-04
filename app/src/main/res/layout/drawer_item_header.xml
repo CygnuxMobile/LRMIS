@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    style="@style/groupStylewhite_A700">
+
+    <LinearLayout
+        android:id="@+id/linearColumnc003"
+        android:background="@color/gray_50"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_180sdp"
+        android:gravity="start"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/frameStack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="start">
+
+            <ImageView
+                android:id="@+id/imageEllipseTwo"
+                android:layout_width="@dimen/_130sdp"
+                android:layout_height="@dimen/_150sdp"
+                android:layout_alignParentTop="true"
+                android:layout_gravity="bottom|start"
+                android:layout_marginEnd="@dimen/_10sdp"
+                android:scaleType="fitXY"
+                android:src="@drawable/img_group_eclips_nav" />
+
+            <ImageView
+                android:id="@+id/img_logo"
+                android:layout_width="@dimen/_40sdp"
+                android:layout_height="@dimen/_40sdp"
+                android:layout_gravity="center"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="@dimen/_70sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:scaleType="fitXY"
+                android:src="@drawable/img_logo" />
+
+            <TextView
+                android:id="@+id/txt_user_name"
+                style="@style/txtOutfitregular20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:singleLine="true"
+                android:text="@string/lbl_user_a"
+                android:layout_below="@+id/img_logo"
+                android:layout_centerHorizontal="true"/>
+
+            <TextView
+                android:id="@+id/tv_designation"
+                style="@style/txtOutfitlight15"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:layout_marginTop="@dimen/_5sdp"
+
+                android:singleLine="true"
+                android:text="@string/lbl_c003"
+                android:layout_below="@+id/txt_user_name"
+                android:layout_centerHorizontal="true"/>
+        </RelativeLayout>
+
+
+        <View
+            android:id="@+id/lineLineNine"
+            android:layout_width="@dimen/_230sdp"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_gravity="center_horizontal"
+            android:background="@color/bluegray_100"
+            android:layout_marginTop="@dimen/_20sdp"/>
+
+
+    </LinearLayout>
+</LinearLayout>
+

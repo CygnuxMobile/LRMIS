@@ -1,0 +1,127 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.kapt'
+    id 'com.google.firebase.crashlytics'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'com.livestockregistration.lrmis'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.livestockregistration.lrmis"
+        minSdk 21
+        targetSdk 35
+        versionCode 37
+        versionName "1.36"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+//        debug {
+//            minifyEnabled true
+//            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+//        }
+
+        applicationVariants.all { variant ->
+            variant.outputs.each { output ->
+                String mTodayDate = new Date().format('dd_MM_YYYY')
+                output.outputFileName = "LRMIS__${mTodayDate}_v${variant.versionName}.apk"
+            }
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+
+    buildFeatures {
+        buildConfig true
+        dataBinding true
+        viewBinding true
+    }
+    flavorDimensions "standard_version"
+    productFlavors {
+        Local_LRMIS {
+            applicationId "com.livestockregistration.lrmis"
+            dimension = "standard_version"
+            buildConfigField "String", "BASE_URL", "\"http://102.130.115.7:3000/\""
+        }
+        Live_LRMIS {
+            applicationId "com.livestockregistration.lrmis"
+            dimension = "standard_version"
+            buildConfigField "String", "BASE_URL", "\"http://41.203.191.122:3233/\""
+        }
+
+    }
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+    buildToolsVersion '34.0.0'
+    ndkVersion '25.1.8937393'
+}
+
+dependencies {
+
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+
+    //sdp
+    implementation 'com.intuit.sdp:sdp-android:1.1.0'
+
+    // - - Retrofit2
+    implementation "com.squareup.retrofit2:retrofit:2.9.0"
+    implementation "com.squareup.retrofit2:converter-gson:2.9.0"
+    implementation "com.squareup.okhttp3:okhttp:5.0.0-alpha.2"
+    implementation "com.squareup.okhttp3:logging-interceptor:5.0.0-alpha.2"
+
+
+
+    //Room Database
+    implementation "androidx.room:room-runtime:2.6.1"
+    kapt "androidx.room:room-compiler:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+
+    //QR scanner
+    implementation 'com.github.yuriy-budiyev:code-scanner:2.3.2'
+
+    //Glide
+    implementation 'com.github.bumptech.glide:glide:4.12.0'
+
+    //Firebase
+    implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
+    implementation("com.google.firebase:firebase-crashlytics")
+    implementation("com.google.firebase:firebase-analytics")
+
+    //Toast
+    implementation 'com.github.yagmurerdogan:Toastic:1.0.0'
+//    kapt "com.google.dagger:hilt-android-compiler:$dagger_hilt_version"
+//    kapt "androidx.hilt:hilt-compiler:$dagger_hilt_compiler_version"
+
+//    implementation 'com.github.stfalcon-studio:StfalconImageViewer:v1.0.1'
+
+    // color Picker
+    implementation 'com.github.QuadFlask:colorpicker:0.0.15'
+
+    //File Picker Module
+    implementation 'com.github.mahdiasd:BottomDialogFilePicker:3.0.4'
+
+
+    implementation 'com.airbnb.android:lottie:5.2.0'
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/mLayoutCardView"
+    android:layout_width="@dimen/_55sdp"
+    android:layout_height="@dimen/_55sdp"
+    android:layout_margin="5dp"
+    android:layout_weight="1"
+    android:elevation="10dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="10dp">
+
+    <RelativeLayout
+        android:id="@+id/rlPhysicalItem"
+        android:layout_width="@dimen/_55sdp"
+        android:layout_height="@dimen/_55sdp">
+
+        <ImageView
+            android:id="@+id/img_stock_report"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/img_livestock_person" />
+
+        <ImageView
+            android:id="@+id/ivItemDeletePhysicalImage"
+            android:layout_width="@dimen/_20sdp"
+            android:layout_height="@dimen/_20sdp"
+            android:scaleType="fitXY"
+            android:padding="5dp"
+            android:src="@drawable/ic_close"
+             />
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>
+
